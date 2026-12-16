@@ -1,91 +1,59 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Casos de Rescate Registrados</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casos de rescate registrados | Sistema de Rescate y Adopción</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <h1>Casos de Rescate Registrados</h1>
-        <p>Listado de animales atendidos por el refugio.</p>
-    </header>
-
-    <nav>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="reportar.html">Reportar rescate</a></li>
-            <li><a href="rescates.html">Casos registrados</a></li>
-        </ul>
-    </nav>
-
-    <main>
-        <section>
-            <h2>Listado de animales rescatados</h2>
-
-            <table >
-                <thead>
-                    <tr>
-                        <th>N.º</th>
-                        <th>Nombre provisional</th>
-                        <th>Categoría</th>
-                        <th>Urgencia</th>
-                        <th>Estado del caso</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <td>001</td>
-                        <td>Max</td>
-                        <td>Perro</td>
-                        <td>Alta</td>
-                        <td>En atención</td>
-                    </tr>
-
-                    <tr>
-                        <td>002</td>
-                        <td>Luna</td>
-                        <td>Gato</td>
-                        <td>Media</td>
-                        <td>En recuperación</td>
-                    </tr>
-
-                    <tr>
-                        <td>003</td>
-                        <td>Rocky</td>
-                        <td>Perro</td>
-                        <td>Baja</td>
-                        <td>Disponible para adopción</td>
-                    </tr>
-
-                    <tr>
-                        <td>004</td>
-                        <td>Animal silvestre 01</td>
-                        <td>Fauna silvestre</td>
-                        <td>Alta</td>
-                        <td>En atención</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-
-        <section>
-            <h2>Información adicional</h2>
-            <p>
-                Los registros presentados son ejemplos
-                demostrativos de los casos que administra
-                el sistema de rescate.
-            </p>
-        </section>
-    </main>
-
-    <footer>
-        <p>Sistema de Rescate y Adopción - 2026</p>
-        <p>Protección y bienestar animal.</p>
-    </footer>
-
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">RA</span><div><strong>Sistema de Rescate y Adopción</strong><span>Protección y bienestar animal</span></div></div>
+      <nav aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="reportar.html">Reportar rescate</a>
+          <a href="rescates.html" aria-current="page">Casos registrados</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="wrap" tabindex="-1">
+    <div class="page-heading">
+      <p class="eyebrow">REFUGIO · ACTIVIDAD 5</p>
+      <h1>Casos de rescate registrados</h1>
+      <p>Listado de animales atendidos por el refugio.</p>
+    </div>
+    <section aria-labelledby="cards-title"><div class="section-head"><h2 id="cards-title">Seguimiento de casos</h2><a class="btn btn-primary" href="reportar.html">Registrar rescate</a></div><div class="grid animal-grid">
+        <article class="card animal-card">
+          <div class="card-top"><span class="animal-mark" aria-hidden="true">P</span><span class="badge badge-alta">Urgencia alta</span></div>
+          <h3>Max</h3><p class="muted">Perro · Caso 001</p>
+          <p class="status">En atención</p>
+        </article>
+        <article class="card animal-card">
+          <div class="card-top"><span class="animal-mark" aria-hidden="true">G</span><span class="badge badge-media">Urgencia media</span></div>
+          <h3>Luna</h3><p class="muted">Gato · Caso 002</p>
+          <p class="status">En recuperación</p>
+        </article>
+        <article class="card animal-card">
+          <div class="card-top"><span class="animal-mark" aria-hidden="true">P</span><span class="badge badge-baja">Urgencia baja</span></div>
+          <h3>Rocky</h3><p class="muted">Perro · Caso 003</p>
+          <p class="status">Disponible para adopción</p>
+        </article>
+        <article class="card animal-card">
+          <div class="card-top"><span class="animal-mark" aria-hidden="true">F</span><span class="badge badge-alta">Urgencia alta</span></div>
+          <h3>Animal silvestre 01</h3><p class="muted">Fauna silvestre · Caso 004</p>
+          <p class="status">En atención</p>
+        </article>
+      </div></section>
+    <section class="card" aria-labelledby="tabla-title"><h2 id="tabla-title">Listado de animales rescatados</h2><p class="muted small">Deslice la tabla horizontalmente en pantallas estrechas.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Tabla de casos registrados"><table><caption>Registros de ejemplo</caption><thead><tr><th scope="col">N.º</th><th scope="col">Nombre provisional</th><th scope="col">Categoría</th><th scope="col">Urgencia</th><th scope="col">Estado del caso</th></tr></thead><tbody>
+          <tr><td>001</td><th scope="row">Max</th><td>Perro</td><td><span class="badge badge-alta">Alta</span></td><td>En atención</td></tr>
+          <tr><td>002</td><th scope="row">Luna</th><td>Gato</td><td><span class="badge badge-media">Media</span></td><td>En recuperación</td></tr>
+          <tr><td>003</td><th scope="row">Rocky</th><td>Perro</td><td><span class="badge badge-baja">Baja</span></td><td>Disponible para adopción</td></tr>
+          <tr><td>004</td><th scope="row">Animal silvestre 01</th><td>Fauna silvestre</td><td><span class="badge badge-alta">Alta</span></td><td>En atención</td></tr>
+        </tbody></table></div></section>
+    <section class="card"><h2>Información adicional</h2><p>Los registros presentados son ejemplos demostrativos de los casos que administra el sistema de rescate.</p></section>
+  </main>
+  <footer class="site-footer"><div class="wrap">Sistema de Rescate y Adopción · 2026<br>Protección y bienestar animal.</div></footer>
 </body>
 </html>

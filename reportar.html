@@ -1,108 +1,49 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Reportar Rescate</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de animales rescatados | Sistema de Rescate y Adopción</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <h1>Registro de Animales Rescatados</h1>
-        <p>Formulario para registrar nuevos casos.</p>
-    </header>
-
-    <nav>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="reportar.html">Reportar rescate</a></li>
-            <li><a href="rescates.html">Casos registrados</a></li>
-        </ul>
-    </nav>
-
-    <main>
-        <section>
-            <h2>Formulario de registro</h2>
-
-            <form action="#" method="post">
-
-                <fieldset>
-                    <legend>Información del rescate</legend>
-
-                    <label for="titulo">
-                        Nombre provisional o título del caso:
-                    </label>
-                    <input type="text" id="titulo"
-                           name="titulo" required>
-
-                    <br><br>
-
-                    <label for="categoria">
-                        Categoría del animal:
-                    </label>
-
-                    <select id="categoria"
-                            name="categoria" required>
-                        <option value="">Seleccione una categoría</option>
-                        <option value="perros">Perros</option>
-                        <option value="gatos">Gatos</option>
-                        <option value="fauna-silvestre">
-                            Fauna Silvestre
-                        </option>
-                    </select>
-
-                    <br><br>
-
-                    <fieldset>
-                        <legend>Urgencia médica</legend>
-
-                        <input type="radio" id="alta"
-                               name="urgencia" value="alta"
-                               required>
-                        <label for="alta">Alta</label>
-
-                        <input type="radio" id="media"
-                               name="urgencia" value="media">
-                        <label for="media">Media</label>
-
-                        <input type="radio" id="baja"
-                               name="urgencia" value="baja">
-                        <label for="baja">Baja</label>
-                    </fieldset>
-
-                    <br>
-
-                    <label for="descripcion">
-                        Descripción del estado del animal:
-                    </label>
-
-                    <br>
-
-                    <textarea id="descripcion"
-                              name="descripcion"
-                              rows="6" cols="40"
-                              placeholder="Describa las condiciones en las que fue encontrado..."
-                              required></textarea>
-
-                    <br><br>
-
-                    <button type="submit">
-                        Registrar rescate
-                    </button>
-
-                    <button type="reset">
-                        Limpiar formulario
-                    </button>
-
-                </fieldset>
-            </form>
-        </section>
-    </main>
-
-    <footer>
-        <p>Sistema de Rescate y Adopción - 2026</p>
-    </footer>
-
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">RA</span><div><strong>Sistema de Rescate y Adopción</strong><span>Protección y bienestar animal</span></div></div>
+      <nav aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="reportar.html" aria-current="page">Reportar rescate</a>
+          <a href="rescates.html">Casos registrados</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="wrap" tabindex="-1">
+    <div class="page-heading">
+      <p class="eyebrow">REFUGIO · ACTIVIDAD 5</p>
+      <h1>Registro de animales rescatados</h1>
+      <p>Formulario para registrar nuevos casos.</p>
+    </div>
+    <section class="card" aria-labelledby="form-title">
+      <h2 id="form-title">Formulario de registro</h2>
+      <p class="muted">Prototipo estático: utilice datos de prueba. No almacena reportes.</p>
+      <form action="reportar.html" method="get">
+        <fieldset><legend>Información del rescate</legend>
+          <div class="form-grid">
+            <div class="field"><label for="titulo">Nombre provisional o título del caso:</label><input type="text" id="titulo" name="titulo" required></div>
+            <div class="field"><label for="categoria">Categoría del animal:</label><select id="categoria" name="categoria" required><option value="">Seleccione una categoría</option><option value="perros">Perros</option><option value="gatos">Gatos</option><option value="fauna-silvestre">Fauna silvestre</option></select></div>
+          </div>
+          <fieldset class="urgency"><legend>Urgencia médica</legend><div class="actions">
+            <label class="radio-choice"><input type="radio" name="urgencia" value="alta" required><span class="badge badge-alta">Alta</span></label>
+            <label class="radio-choice"><input type="radio" name="urgencia" value="media"><span class="badge badge-media">Media</span></label>
+            <label class="radio-choice"><input type="radio" name="urgencia" value="baja"><span class="badge badge-baja">Baja</span></label>
+          </div></fieldset>
+          <div class="field"><label for="descripcion">Descripción del estado del animal:</label><textarea id="descripcion" name="descripcion" rows="6" placeholder="Describa las condiciones en las que fue encontrado..." required></textarea></div>
+          <div class="actions"><button type="submit" class="btn btn-primary">Registrar rescate de prueba</button><button type="reset" class="btn btn-danger">Limpiar formulario</button><a class="btn btn-secondary" href="rescates.html">Consultar casos</a></div>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap">Sistema de Rescate y Adopción · 2026<br>Protección y bienestar animal.</div></footer>
 </body>
 </html>
