@@ -20,11 +20,11 @@
   </header>
   <main id="contenido" class="wrap" tabindex="-1">
     <div class="page-heading">
-      <p class="eyebrow">REFUGIO · ACTIVIDAD 5</p>
+      <p class="eyebrow">REFUGIO · ACTIVIDAD 6</p>
       <h1>Registro de animales rescatados</h1>
       <p>Formulario para registrar nuevos casos.</p>
     </div>
-    <section class="card" aria-labelledby="form-title">
+    <div class="report-layout"><section class="card" aria-labelledby="form-title">
       <h2 id="form-title">Formulario de registro</h2>
       <p class="muted">Prototipo estático: utilice datos de prueba. No almacena reportes.</p>
       <form action="reportar.html" method="get">
@@ -43,6 +43,18 @@
         </fieldset>
       </form>
     </section>
+    <aside class="card guide-panel" aria-labelledby="guide-title">
+      <h2 id="guide-title">Orientación para el registro</h2>
+      <p>Identifique la categoría y describa las condiciones en que se encontró al animal.</p>
+      <h3>Prioridad de atención</h3>
+      <dl class="urgency-guide">
+        <div><dt><span class="badge badge-alta">Alta</span></dt><dd>Requiere atención prioritaria.</dd></div>
+        <div><dt><span class="badge badge-media">Media</span></dt><dd>Necesita evaluación y seguimiento.</dd></div>
+        <div><dt><span class="badge badge-baja">Baja</span></dt><dd>Caso estable para seguimiento.</dd></div>
+      </dl>
+      <p class="small muted">Categorías de ejemplo para el prototipo; no sustituyen una evaluación veterinaria.</p>
+      <a class="btn btn-secondary" href="rescates.html">Consultar casos</a>
+    </aside></div>
   </main>
   <footer class="site-footer"><div class="wrap">Sistema de Rescate y Adopción · 2026<br>Protección y bienestar animal.</div></footer>
 </body>
