@@ -1,70 +1,79 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Sistema de Rescate y Adopción</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bienvenidos al refugio | Sistema de Rescate y Adopción</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header>
-        <h1>Sistema de Rescate y Adopción</h1>
-        <p>Protegiendo y brindando oportunidades a los animales.</p>
-    </header>
-
-    <nav>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="reportar.html">Reportar rescate</a></li>
-            <li><a href="rescates.html">Casos registrados</a></li>
-        </ul>
-    </nav>
-
-    <main>
-        <section>
-            <h2>Bienvenidos al refugio</h2>
-            <p>
-                Este sistema permite organizar y gestionar
-                la información de los animales rescatados,
-                facilitando el seguimiento de cada caso.
-            </p>
-        </section>
-
-        <section>
-            <h2>Resumen del refugio</h2>
-
-            <article>
-                <h3>Animales rescatados</h3>
-                <p>Total de animales registrados: 25</p>
-            </article>
-
-            <article>
-                <h3>Casos pendientes</h3>
-                <p>Casos que requieren seguimiento: 8</p>
-            </article>
-
-            <article>
-                <h3>Animales disponibles</h3>
-                <p>Animales en proceso de adopción: 12</p>
-            </article>
-        </section>
-
-        <section>
-            <h2>Accesos principales</h2>
-            <p>
-                <a href="reportar.html">Registrar un nuevo rescate</a>
-            </p>
-            <p>
-                <a href="rescates.html">Consultar casos registrados</a>
-            </p>
-        </section>
-    </main>
-
-    <footer>
-        <p>Sistema de Rescate y Adopción - 2026</p>
-        <p>Todos los derechos reservados.</p>
-    </footer>
-
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">RA</span><div><strong>Sistema de Rescate y Adopción</strong><span>Protección y bienestar animal</span></div></div>
+      <nav aria-label="Navegación principal">
+          <a href="index.html" aria-current="page">Inicio</a>
+          <a href="reportar.html">Reportar rescate</a>
+          <a href="rescates.html">Casos registrados</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="wrap" tabindex="-1">
+    <div class="page-heading">
+      <p class="eyebrow">REFUGIO · ACTIVIDAD 5</p>
+      <h1>Bienvenidos al refugio</h1>
+      <p>Protegiendo y brindando oportunidades a los animales.</p>
+    </div>
+    <section class="hero" aria-labelledby="hero-title">
+      <div><p class="eyebrow">GESTIÓN DE RESCATES</p><h2 id="hero-title">Cada rescate cuenta</h2><p>Este sistema organiza la información de los animales rescatados y facilita el seguimiento de cada caso.</p></div>
+      <div class="actions"><a class="btn btn-primary" href="reportar.html">Registrar un nuevo rescate</a><a class="btn btn-secondary" href="rescates.html">Consultar casos registrados</a></div>
+    </section>
+    <section aria-labelledby="resumen">
+      <h2 id="resumen">Resumen del refugio</h2>
+      <div class="grid stats">
+        <article class="card metric"><span>Animales rescatados</span><strong>25</strong><p>Total registrado</p></article>
+        <article class="card metric"><span>Casos pendientes</span><strong>8</strong><p>Requieren seguimiento</p></article>
+        <article class="card metric"><span>Animales disponibles</span><strong>12</strong><p>En proceso de adopción</p></article>
+      </div>
+      <p class="muted small">Indicadores demostrativos de la página original; el listado muestra cuatro casos de ejemplo.</p>
+    </section>
+    <section aria-labelledby="casos"><h2 id="casos">Casos de ejemplo</h2><div class="grid animal-grid">
+        <article class="card animal-card">
+          <div class="card-top"><span class="animal-mark" aria-hidden="true">P</span><span class="badge badge-alta">Urgencia alta</span></div>
+          <h3>Max</h3><p class="muted">Perro · Caso 001</p>
+          <p class="status">En atención</p>
+        </article>
+        <article class="card animal-card">
+          <div class="card-top"><span class="animal-mark" aria-hidden="true">G</span><span class="badge badge-media">Urgencia media</span></div>
+          <h3>Luna</h3><p class="muted">Gato · Caso 002</p>
+          <p class="status">En recuperación</p>
+        </article>
+        <article class="card animal-card">
+          <div class="card-top"><span class="animal-mark" aria-hidden="true">P</span><span class="badge badge-baja">Urgencia baja</span></div>
+          <h3>Rocky</h3><p class="muted">Perro · Caso 003</p>
+          <p class="status">Disponible para adopción</p>
+        </article>
+        <article class="card animal-card">
+          <div class="card-top"><span class="animal-mark" aria-hidden="true">F</span><span class="badge badge-alta">Urgencia alta</span></div>
+          <h3>Animal silvestre 01</h3><p class="muted">Fauna silvestre · Caso 004</p>
+          <p class="status">En atención</p>
+        </article>
+      </div></section>
+    <section class="library" aria-labelledby="ui"><p class="eyebrow">DESIGN SYSTEM</p><h2 id="ui">Biblioteca de componentes</h2>
+      <div class="card"><h3>Paleta corporativa</h3><div class="palette">
+        <div><span class="swatch primary"></span>Primario <code>#59418A</code></div>
+        <div><span class="swatch secondary"></span>Secundario <code>#245A50</code></div>
+        <div><span class="swatch success"></span>Éxito <code>#226544</code></div>
+        <div><span class="swatch error"></span>Error <code>#A52E46</code></div>
+        <div><span class="swatch warning"></span>Advertencia <code>#795000</code></div>
+      </div></div>
+      <div class="grid demo-grid">
+        <article class="card"><h3>Botones</h3><p>Prueba el foco con Tab y el estado hover con el puntero.</p><div class="actions"><button class="btn btn-primary" type="button">Primario</button><button class="btn btn-secondary" type="button">Secundario</button><button class="btn btn-danger" type="button">Peligro</button></div><p class="small muted">Muestras visuales; no ejecutan operaciones.</p></article>
+        <article class="card"><h3>Etiquetas de urgencia</h3><div class="actions"><span class="badge badge-alta">Alta</span><span class="badge badge-media">Media</span><span class="badge badge-baja">Baja</span></div></article>
+      </div>
+      <article class="card"><h3>Campos de formulario</h3><form action="#ui" method="get"><div class="form-grid"><div class="field"><label for="demo-nombre">Nombre provisional</label><input id="demo-nombre" type="text" placeholder="Ej. Max" required></div><div class="field"><label for="demo-categoria">Categoría</label><select id="demo-categoria" required><option value="">Seleccione</option><option>Perros</option><option>Gatos</option><option>Fauna silvestre</option></select></div></div><div class="actions"><button type="reset" class="btn btn-secondary">Limpiar muestra</button><button class="btn btn-primary" type="submit">Validar muestra</button></div></form></article>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap">Sistema de Rescate y Adopción · 2026<br>Protección y bienestar animal.</div></footer>
 </body>
 </html>
